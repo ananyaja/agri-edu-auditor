@@ -72,6 +72,12 @@ cd agri-edu-auditor
 python3 data_contract/build_quarantine_log.py
 ```
 
+### Local Gradio Demo
+
+![Gradio leaf classifier demo](docs/gradio_demo.png)
+
+*Example CPU inference output on a `Potato___Early_blight` sample leaf showing top-2 predictions and the corresponding remedy card.*
+
 ## Credits
 
 - **Dataset:** PlantVillage subset via Hugging Face (`GVjahnavi/PlantVillage_dataset`).
@@ -81,3 +87,5 @@ python3 data_contract/build_quarantine_log.py
 ## License
 
 Licensed under the **MIT License**. See [`LICENSE`](LICENSE) for full terms.
+
+
