@@ -1,0 +1,33 @@
+{
+  "healthy": {
+    "summary": "Leaf looks healthy based on visual patterns.",
+    "actions": [
+      "Maintain consistent spacing and airflow between plants.",
+      "Water at the base rather than wetting leaves late in the day."
+    ]
+  },
+  "Early_blight": {
+    "summary": "Fungal disease (typically concentric brown spots on older leaves).",
+    "actions": [
+      "Prune and remove heavily affected lower leaves away from the field.",
+      "Mulch around the base to reduce soil splash onto leaves.",
+      "Consult a local agricultural extension officer before applying fungicides."
+    ]
+  },
+  "Late_blight": {
+    "summary": "Fast-spreading oomycete infection favored by cool, damp conditions.",
+    "actions": [
+      "Isolate or remove infected foliage immediately to limit spread.",
+      "Avoid overhead watering and improve drainage/airflow.",
+      "Check with a local agricultural officer promptly for targeted control."
+    ]
+  },
+  "default": {
+    "summary": "Potential leaf stress or disease pattern detected.",
+    "actions": [
+      "Retake a sharp photo in natural daylight against a plain background.",
+      "Inspect both the top and underside of nearby leaves.",
+      "Verify with a local agricultural extension officer before spraying."
+    ]
+  }
+}

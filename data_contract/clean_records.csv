@@ -1,0 +1,5 @@
+source_file,record_id,record_date,crop,quantity_kg,region
+supply.csv,S-001,2026-12-01,Tomato,120.5,Cuttack
+supply.csv,S-002,2026-12-02,Potato,250,Puri
+demand.csv,D-001,2026-12-01,Tomato,100,Cuttack
+demand.csv,D-002,2026-12-02,Potato,200,Puri

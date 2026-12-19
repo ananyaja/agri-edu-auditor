@@ -1,0 +1,6 @@
+source_file,source_line,record_id,record_date,crop,quantity_kg,region,quarantine_reason,run_timestamp
+supply.csv,4,S-003,2026-13-05,Tomato,80,Cuttack,invalid_date_format,2026-12-19T05:23:02Z
+supply.csv,5,S-004,2026-12-04,Potato,-15,Khordha,non_positive_quantity,2026-12-19T05:23:02Z
+supply.csv,6,,2026-12-05,Tomato,60,Cuttack,missing_record_id,2026-12-19T05:23:02Z
+demand.csv,4,D-003,2026-12-03,Tomato,not_a_number,Cuttack,invalid_quantity_number,2026-12-19T05:23:02Z
+demand.csv,5,D-004,2026-12-04,Onion,50,Khordha,unexpected_crop,2026-12-19T05:23:02Z

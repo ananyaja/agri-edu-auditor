@@ -1,0 +1,6 @@
+record_id,record_date,crop,quantity_kg,region
+S-001,2026-12-01,Tomato,120.5,Cuttack
+S-002,2026-12-02,Potato,250,Puri
+S-003,2026-13-05,Tomato,80,Cuttack
+S-004,2026-12-04,Potato,-15,Khordha
+,2026-12-05,Tomato,60,Cuttack
