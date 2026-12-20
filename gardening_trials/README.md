@@ -7,20 +7,9 @@ Comparable home-gardening and controlled-trial metadata log under identical fiel
 - **Electrical/electroculture notes:** Log exact setup and safety boundaries; keep a matched control without electrical input.
 
 ## Run
+
 ```bash
 python3 gardening_trials/validate_trials.py
-
 ```
 
-Outputs `clean_trials.csv` and `quarantine_trials.csv` with strict row accounting (`Input = Clean + Quarantined`).
-
-
-
-### Quick Check & Commit
-
-```python
-%%bash
-cd /content/agri-edu-auditor
-python3 gardening_trials/validate_trials.py
-git status --short
-```
+Outputs clean_trials.csv and quarantine_trials.csv with strict row accounting (Input = Clean + Quarantined).
