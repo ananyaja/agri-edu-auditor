@@ -12,7 +12,7 @@ Educational repo pairing deterministic CSV data contracts (no silent drops) with
 1. **`data_contract/`** — Deterministic CSV auditing and supply/demand reconciliation with **no silent row drops**.
 2. **`leaf_edu_ml/`** — An educational 2-crop (Tomato & Potato, 13 classes in the Colab subset) leaf-disease classifier built with transfer learning, outputting top-2 predictions with confidence scores and plain-language remedy cards.
 
-No ads, no marketplace backend, and no hidden filtering—just reproducible fundamentals
+No ads, no marketplace backend, and no hidden filtering—just reproducible fundamentals.
 
 ## Scope
 
@@ -84,6 +84,10 @@ git clone https://github.com/ananyaja/agri-edu-auditor.git
 cd agri-edu-auditor
 python3 data_contract/build_quarantine_log.py
 ```
+
+## Stack & Boundaries
+
+This repository uses **Google Colab** for reproducible Python prototyping and file exports, **BigQuery** for declarative SQL auditing and quarantine accounting (keeping raw staging as `STRING` before casting), **Kaggle** for public datasets and baseline comparisons, and **Gemini** to help draft schemas, spot edge cases, and tighten documentation. All AI-assisted code and claims are verified against actual outputs before publishing; the repository remains strictly educational rather than a commercial or diagnostic tool.
 
 ## Credits
 
