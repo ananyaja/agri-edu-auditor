@@ -14,7 +14,7 @@ python3 gardening_trials/validate_trials.py
 
 Outputs `clean_trials.csv` and `quarantine_trials.csv` with strict row accounting (`Input = Clean + Quarantined`).
 
-```
+
 
 ### Quick Check & Commit
 
