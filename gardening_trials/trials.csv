@@ -1,0 +1,5 @@
+trial_id,date,crop,system_type,substrate_or_media,compost_or_amendment,pest_control_note,watering_interval_days,electrical_treatment,source_ref,notes
+TR-001,2026-12-20,Tomato,terrace_bucket,soil_coir_sand,homemade_bucket_compost,soil_cover_and_manual_check,2,none,local_trial,Baseline control bucket
+TR-002,2026-12-20,Tomato,grow_bag,coco_peat_perlite,homemade_bucket_compost,neem_or_verified_note,2,none,local_trial,Compare drainage vs bucket
+TR-003,2026-12-20,Spinach,hydroponic,expanded_clay_or_nft,none_mineral_only,airflow_check,1,none,verified_source,Placeholder until nutrient log is added
+TR-004,2026-12-20,Potato,raised_bed,loam_compost,aged_compost_plus_soil,hilling_check,3,low_voltage_dc_control_pending,pending_verification,Keep electrical trials strictly experimental and logged
