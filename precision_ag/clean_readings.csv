@@ -1,0 +1,4 @@
+reading_id,timestamp_utc,zone_id,sensor_type,value,unit,control_mode,irrigation_action,status,notes
+PA-001,2026-12-20T06:00:00Z,zone_1,air_temp,24.5,C,manual,none,verified_observation,Morning baseline reading
+PA-002,2026-12-20T06:00:00Z,zone_1,air_humidity,68.0,%,manual,none,verified_observation,Normal morning humidity
+PA-003,2026-12-20T06:05:00Z,zone_1,soil_moisture,28.0,%,threshold_rule,irrigate_on,pilot_note,Below 30% threshold; check root zone

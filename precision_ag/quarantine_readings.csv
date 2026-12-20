@@ -1,0 +1,3 @@
+reading_id,timestamp_utc,zone_id,sensor_type,value,unit,control_mode,irrigation_action,status,notes,quarantine_reason
+PA-004,2026-12-20T06:10:00Z,zone_1,flow_rate,0.0,L/min,threshold_rule,irrigate_on,pilot_note,Zero flow while active; inspect line,fault_no_flow_while_irrigating
+PA-005,2026-12-20T06:15:00Z,zone_1,air_humidity,140.0,%,manual,none,unverified_hypothesis,Out-of-range humidity spike,out_of_range:air_humidity=140.0
